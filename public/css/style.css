@@ -1,6 +1,3 @@
-/* Sweet Crumbs — Unified Editorial Patisserie & Chocolatier Design System
- * Shares exact tokens, fonts (Prata + Inter), hairline nav, and gradients with story.css.
- */
 :root {
   --ink: #2A0F0D;
   --cream: #F2E8DA;
@@ -159,7 +156,6 @@ button:disabled {
   font-size: 0.9rem;
 }
 
-/* Editorial Header & Navigation (mirrors story.css nav) */
 header#nav.sc-nav {
   position: sticky;
   top: 0;
@@ -315,7 +311,6 @@ header#nav.sc-nav {
   width: calc(50% - clamp(20px, 3vw, 44px) - 150px);
 }
 
-/* Nav Bag Badge & Fly-to-Cart Animation */
 .nav-bag-badge {
   position: absolute;
   top: -5px;
@@ -381,7 +376,6 @@ header#nav.sc-nav {
   animation: badgePop 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Mobile burger & drawer */
 .sc-burger {
   display: none;
   background: none;
@@ -511,7 +505,6 @@ main {
   color: var(--btn-light);
 }
 
-/* Shared Editorial Pill Buttons */
 .hero-cta,
 .btn-outline-light,
 form button,
@@ -585,7 +578,6 @@ form button:hover,
   color: var(--red);
 }
 
-/* Shop Hero */
 .hero {
   min-height: 510px;
   display: grid;
@@ -727,7 +719,6 @@ form button:hover,
   text-transform: uppercase;
 }
 
-/* Menu Section */
 .menu-section {
   padding: 4.5rem 0 4rem;
 }
@@ -1055,7 +1046,6 @@ form button:hover,
   margin-bottom: 0.35rem;
 }
 
-/* Crimson Feature Banner (echoes Section 2 of the Story) */
 .sweet-promise {
   display: flex;
   align-items: center;
@@ -1085,7 +1075,6 @@ form button:hover,
   font-size: 0.94rem;
 }
 
-/* Editorial Footer */
 .site-footer {
   text-align: center;
   border-top: 1px solid var(--line);
@@ -1119,7 +1108,6 @@ form button:hover,
   font-size: 0.76rem;
 }
 
-/* Inner Pages Shared Layout */
 body:not(.home-page) main {
   padding: 3.2rem 0 4.5rem;
   min-height: calc(100vh - 76px);
@@ -1189,7 +1177,6 @@ textarea {
   min-height: 92px;
 }
 
-/* Auth Shell (login / signup) */
 .auth-shell {
   max-width: 480px;
   margin: 1.5rem auto 0;
@@ -1213,7 +1200,6 @@ textarea {
   text-underline-offset: 3px;
 }
 
-/* Glassmorphic Cart Page (matching story cream / kirsch-red / cocoa-dark palette) */
 .cart-page {
   position: relative;
   overflow-x: clip;
@@ -1729,7 +1715,6 @@ textarea {
   margin-top: 1.5rem;
 }
 
-/* Order Status Badges */
 .badge {
   display: inline-block;
   padding: 0.26rem 0.75rem;
@@ -1759,7 +1744,6 @@ textarea {
   font-size: 0.7rem;
 }
 
-/* Profile Grid */
 .profile-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -1772,7 +1756,6 @@ textarea {
   margin-top: 1rem;
 }
 
-/* Console Layout */
 .tabs {
   display: flex;
   gap: 0.6rem;
@@ -1843,7 +1826,6 @@ th {
   font-size: 1.4rem;
 }
 
-/* Responsive */
 @media (max-width: 980px) {
   header#nav.sc-nav {
     height: 64px;
@@ -1870,7 +1852,7 @@ th {
   .sc-logo-main { font-size: clamp(1.05rem, 4.4vw, 1.4rem); }
   .sc-logo-sub { font-size: 0.46rem; margin-top: 4px; }
 
-  /* Mobile GPU performance: lighter frosted blur & static ambient blobs */
+
   .blob {
     filter: blur(36px);
     animation: none;
