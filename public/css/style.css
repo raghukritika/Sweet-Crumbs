@@ -194,7 +194,10 @@ header#nav.sc-nav {
 
 .sc-nav-right {
   justify-content: flex-end;
-  padding-right: 112px;
+  padding-right: 145px;
+  gap: 28px;
+  min-width: 0;
+}
 }
 
 .sc-nav-group a,
@@ -257,9 +260,12 @@ header#nav.sc-nav {
   right: clamp(20px, 3vw, 44px);
   top: 50%;
   transform: translateY(-50%);
+
   display: flex;
   align-items: center;
-  gap: 18px;
+  justify-content: center;
+  gap: 20px;
+  white-space: nowrap;
 }
 
 .sc-icon-btn {
@@ -267,13 +273,15 @@ header#nav.sc-nav {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
-  border: 0;
-  background: none;
+  flex-shrink: 0;
+
+  width: 32px;
+  height: 32px;
+
+  border: none;
+  background: transparent;
   color: inherit;
-  text-decoration: none;
-  transition: opacity 0.2s, transform 0.2s;
+  cursor: pointer;
 }
 
 .sc-icon-btn:hover {
